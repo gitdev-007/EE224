@@ -183,11 +183,3 @@ Because the hardware array is $4 \times 4$, larger matrix multiplications $C_{M 
    - Under *NativeLink Settings*, select *Compile test bench* $\rightarrow$ Choose `tb_systolic_4x4` (or `tb_cnn_inference`).
    - Run *Tools $\rightarrow$ Run Simulation Tool $\rightarrow$ RTL Simulation*.
 5. **Timing Constraints ($F_{max}$):** The design achieves $F_{max} > 150\text{ MHz}$ on Intel MAX 10 targets under the provided `systolic.sdc` constraints.
-
----
-
-## 👥 Group Project Submission
-
-- **Report Document:** [`EE224_Project_Report_Systolic_Arrays_CNN_Inference.pdf`](file:///c:/Users/Dev%20Tinker/Desktop/EE224/EE224_Project_Report_Systolic_Arrays_CNN_Inference.pdf)
-- **Course:** EE 224 Digital Systems, Semester 1, 2026–2027
-- **Submission Date:** November 2026
