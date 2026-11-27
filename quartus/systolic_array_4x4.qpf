@@ -1,0 +1,10 @@
+# ============================================================================
+# Intel Quartus Prime Project File (QPF)
+# Project Name: systolic_array_4x4
+# EE 224 Digital Systems - Course Project
+# ============================================================================
+
+QUARTUS_VERSION = "20.1"
+DATE = "18:40:00 November 16, 2026"
+
+PROJECT_REVISION = "systolic_array_4x4"

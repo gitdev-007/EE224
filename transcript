@@ -1,0 +1,13 @@
+# vsim -c -do "run -all; quit -f" tb_cnn_inference 
+# Start time: 17:24:00 on Nov 19,2026
+# Loading work.tb_cnn_inference
+# Loading work.systolic_array_4x4
+# Loading work.pe
+# run -all
+# Test PASSED: Hardware output matches golden model exactly!
+# Matrix dimensions: (4x9) x (9x4) = 4x4
+# Clock cycles: 15 cycles (3 + 3 + 9 = 15)
+# ** Note: $finish    : verilog/tb_cnn_inference.v(130)
+#    Time: 200 ns  Iteration: 0  Instance: /tb_cnn_inference
+# End time: 17:24:01 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

@@ -1,0 +1,17 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/Users/Dev\ Tinker/Desktop/EE224/verilog {C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v}
+
+vlog -vlog01compat -work work +incdir+C:/Users/Dev\ Tinker/Desktop/EE224/verilog {C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_pe.v}
+
+vsim -t 1ps -L work -L rtl_work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -voptargs="+acc"  tb_pe
+
+add wave *
+view structure
+view signals
+run -all

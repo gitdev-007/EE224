@@ -1,0 +1,24 @@
+# vsim -c -L work tb_pe -do "add wave *; run -all; quit" 
+# Start time: 19:44:36 on Nov 17,2026
+# Loading work.tb_pe
+# Loading work.pe
+# add wave *
+#  run -all
+# --------------------------------------------------------------------------------------
+# Time(ns) | Cycle | Reset | ain(t-1) | bin(t-1) | aout(t) | bout(t) | cout(t) | Expected | Status
+# ---------+-------+-------+----------+----------+---------+---------+---------+----------+-------
+#   16000 |     0 | 00001 |        0 |        0 |       0 |       0 |       0 |        0 | RESET
+#   36000 |     1 | 00000 |        2 |        3 |       2 |       3 |       6 |        6 | PASS
+#   46000 |     2 | 00000 |        4 |        5 |       4 |       5 |      26 |       26 | PASS
+#   56000 |     3 | 00000 |       -3 |        6 |      -3 |       6 |       8 |        8 | PASS
+#   66000 |     4 | 00000 |        7 |       -2 |       7 |      -2 |      -6 |       -6 | PASS
+#   76000 |     5 | 00000 |       -4 |       -5 |      -4 |      -5 |      14 |       14 | PASS
+#   86000 |     6 | 00000 |        0 |        0 |       0 |       0 |      14 |       14 | PASS
+#   96000 |     7 | 00000 |       10 |       10 |      10 |      10 |     114 |      114 | PASS
+#  106000 |     8 | 00000 |        0 |        0 |       0 |       0 |     114 |      114 | PASS
+# --------------------------------------------------------------------------------------
+# Test PASSED: All PE outputs match expected behavior.
+# ** Note: $finish    : C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_pe.v(81)
+#    Time: 126 ns  Iteration: 0  Instance: /tb_pe
+# End time: 19:44:36 on Nov 17,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

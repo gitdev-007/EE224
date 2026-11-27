@@ -1,0 +1,38 @@
+# ============================================================================
+# Intel Quartus Prime Settings File (QSF)
+# Project: systolic_array_4x4
+# Device Family: MAX 10 (or Cyclone IV / Cyclone V)
+# ============================================================================
+
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M50DAF484C7G
+set_global_assignment -name TOP_LEVEL_ENTITY systolic_array_4x4
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 20.1.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "18:40:00  NOVEMBER 16, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "20.1.1 Lite Edition"
+
+# Source Design Files
+set_global_assignment -name VERILOG_FILE ../src/pe.v
+set_global_assignment -name VERILOG_FILE ../src/systolic_array_4x4.v
+
+# EDA Simulation Settings for ModelSim / Questa
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_TIME_SCALE "1 ns" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name EDA_TEST_BENCH_ENABLE_STATUS TEST_BENCH_MODE -section_id eda_simulation
+set_global_assignment -name EDA_NATIVELINK_SIMULATION_TEST_BENCH tb_systolic_4x4 -section_id eda_simulation
+
+# Testbench Configuration for 4x4 Systolic Array
+set_global_assignment -name EDA_TEST_BENCH_NAME tb_systolic_4x4 -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id tb_systolic_4x4
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME tb_systolic_4x4 -section_id tb_systolic_4x4
+set_global_assignment -name EDA_TEST_BENCH_FILE ../tb/tb_systolic_4x4.v -section_id tb_systolic_4x4
+
+# Timing Constraints SDC
+set_global_assignment -name SDC_FILE systolic.sdc
+
+# Optimization Settings
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256

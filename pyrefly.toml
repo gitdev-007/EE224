@@ -1,0 +1,15 @@
+project-includes = [
+    "**/*.py*",
+]
+
+python-interpreter-path = "C:/Python314/python.exe"
+
+site-packages-path = [
+    "C:/Users/Dev Tinker/AppData/Roaming/Python/Python314/site-packages",
+    "C:/Python314/Lib/site-packages",
+]
+
+[errors]
+missing-import = "ignore"
+missing-source = "ignore"
+missing-attribute = "ignore"

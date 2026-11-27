@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "C:\\Python314\\python.exe",
+    "python.analysis.extraPaths": [
+        "C:\\Users\\Dev Tinker\\AppData\\Roaming\\Python\\Python314\\site-packages"
+    ],
+    "python.autoComplete.extraPaths": [
+        "C:\\Users\\Dev Tinker\\AppData\\Roaming\\Python\\Python314\\site-packages"
+    ],
+    "python.pyrefly.disableTypeErrors": true,
+    "python.pyrefly.typeCheckingMode": "off",
+    "python.pyrefly.displayTypeErrors": "force-off"
+}

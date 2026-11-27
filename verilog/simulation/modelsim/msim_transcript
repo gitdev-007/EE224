@@ -1,0 +1,1009 @@
+# Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# do verilog_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/Dev\ Tinker/Desktop/EE224/verilog {C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:23:04 on Nov 19,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog" C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v 
+# -- Compiling module systolic_array_4x4
+# 
+# Top level modules:
+# 	systolic_array_4x4
+# End time: 17:23:04 on Nov 19,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/Dev\ Tinker/Desktop/EE224/verilog {C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:23:04 on Nov 19,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog" C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v 
+# -- Compiling module pe
+# 
+# Top level modules:
+# 	pe
+# End time: 17:23:04 on Nov 19,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/Dev\ Tinker/Desktop/EE224/verilog {C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:23:04 on Nov 19,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog" C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v 
+# -- Compiling module tb_cnn_inference
+# 
+# Top level modules:
+# 	tb_cnn_inference
+# End time: 17:23:04 on Nov 19,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs="+acc"  tb_cnn_inference
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs=""+acc"" tb_cnn_inference 
+# Start time: 17:23:04 on Nov 19,2026
+# Loading work.tb_cnn_inference
+# Loading work.systolic_array_4x4
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[0]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[1]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[2]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[0]/COL[3]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[0]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[1]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[2]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[1]/COL[3]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[0]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[1]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[2]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[2]/COL[3]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[0]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[1]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[2]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# ** Warning: (vsim-3017) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Too few port connections. Expected 45, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'reset' not found in the connected module (2nd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'ain' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bin' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'aout' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'bout' not found in the connected module (6th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Error: (vsim-3063) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): Port 'cout' not found in the connected module (7th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_cnn_inference/dut/ROW[3]/COL[3]/pe_inst File: nofile
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'reinit'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'drshft'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe_ye_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'par_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'word_sel'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nerase_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nprog_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'begin_main_erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_low'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nisc_read_high'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pe_lockout'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'jtag'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb2'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb8'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb16'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb25'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'zb50'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'wdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'rdata'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pulse_cnt'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'sp_pass_ufm'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'cbe_dsm_osc4'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'xe'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ye'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'se'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'pv'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'ev'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'be'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'mas1'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'prog'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'nvstr'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_en'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'next_ev_count_preset'.
+# ** Warning: (vsim-3722) C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v(72): [TFMPC] - Missing connection for port 'erase_verify'.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./verilog_run_msim_rtl_verilog.do PAUSED at line 13
+vlog -work work pe.v systolic_array_4x4.v tb_cnn_inference.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 17:23:19 on Nov 19,2026
+# vlog -reportprogress 300 -work work pe.v systolic_array_4x4.v tb_cnn_inference.v 
+# ** Error: (vlog-7) Failed to open design unit file "pe.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 17:23:19 on Nov 19,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/vlog failed.
+vsim -L work tb_cnn_inference
+# vsim -L work tb_cnn_inference 
+# Start time: 17:23:04 on Nov 19,2026
+# Loading work.tb_cnn_inference
+# Loading work.systolic_array_4x4
+# Loading work.pe
+add wave *
+run all
+# Invalid time value: all
+run -all
+# Test PASSED: Hardware output matches golden model exactly!
+# Matrix dimensions: (4x9) x (9x4) = 4x4
+# Clock cycles: 15 cycles (3 + 3 + 9 = 15)
+# ** Note: $finish    : C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v(130)
+#    Time: 200 ns  Iteration: 0  Instance: /tb_cnn_inference
+# 1
+# Break in Module tb_cnn_inference at C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v line 130
+# End time: 18:21:58 on Nov 20,2026, Elapsed time: 24:58:54
+# Errors: 97, Warnings: 720

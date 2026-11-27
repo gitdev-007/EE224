@@ -1,0 +1,76 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Dev Tinker/Desktop/EE224/verilog/simulation/modelsim
+vpe
+Z1 !s110 1795089184
+!i10b 1
+!s100 =zNNREO6SSQAMkJT^^4zg1
+IPi14KmT64XbfE08c=z;C51
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1795026520
+8C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v
+FC:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v
+L0 5
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1795089184.000000
+!s107 C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog|C:/Users/Dev Tinker/Desktop/EE224/verilog/pe.v|
+!i113 1
+Z5 o-vlog01compat -work work
+Z6 !s92 -vlog01compat -work work {+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog}
+Z7 tCvgOpt 0
+vsystolic_array_4x4
+R1
+!i10b 1
+!s100 EjLYIa>gAaEN]CLMJAKJl2
+ImUP>g]jki5<kI=;23M8PX3
+R2
+R0
+w1794936026
+8C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v
+FC:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v
+L0 6
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog|C:/Users/Dev Tinker/Desktop/EE224/verilog/systolic_array_4x4.v|
+!i113 1
+R5
+R6
+R7
+vtb_cnn_inference
+R1
+!i10b 1
+!s100 NjWkDT6FgDoi25[2CFCoV1
+I7id2E[PT9>9X9>A`ze8CX2
+R2
+R0
+w1794935665
+8C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v
+FC:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v
+L0 7
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/Dev Tinker/Desktop/EE224/verilog|C:/Users/Dev Tinker/Desktop/EE224/verilog/tb_cnn_inference.v|
+!i113 1
+R5
+R6
+R7

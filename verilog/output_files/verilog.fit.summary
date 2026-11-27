@@ -1,0 +1,18 @@
+Fitter Status : Failed - Thu Nov 19 17:22:27 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : verilog
+Top-level Entity Name : systolic_array_4x4
+Family : MAX 10
+Device : 10M50DAF484C7G
+Timing Models : Final
+Total logic elements : 897 / 49,760 ( 2 % )
+    Total combinational functions : 897 / 49,760 ( 2 % )
+    Dedicated logic registers : 896 / 49,760 ( 2 % )
+Total registers : 896
+Total pins : 642 / 360 ( 178 % )
+Total virtual pins : 0
+Total memory bits : 0 / 1,677,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 32 / 288 ( 11 % )
+Total PLLs : 0 / 4 ( 0 % )
+UFM blocks : 0 / 1 ( 0 % )
+ADC blocks : 0 / 2 ( 0 % )
