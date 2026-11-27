@@ -14,13 +14,13 @@
 
 This project implements a hardware-software co-design framework for accelerating Convolutional Neural Network (CNN) inference on a custom **2D Mesh Systolic Array**:
 
-1. **Part A — Processing Element (PE):** Designed a parameterized Multiply-Accumulate (MAC) processing element in Verilog HDL with registered horizontal ($a$) and vertical ($b$) propagation, and an internal 32-bit feedback accumulation register ($c_{out}$).
+1. **Part A — Processing Element (PE):** Designed a parameterized Multiply-Accumulate (MAC) processing element in Verilog HDL with registered horizontal (`a`) and vertical (`b`) propagation, and an internal 32-bit feedback accumulation register (`c_out`).
 2. **Part B — 4x4 Systolic Array:** Structurally interconnected 16 PEs into a 2D mesh fabric with skewed input scheduling. Verified:
-   - $4 \times 4$ matrix multiplication in **10 clock cycles** ($2(N-1) + K = 6 + 4$).
-   - $4 \times 8$ by $8 \times 4$ matrix multiplication in **14 clock cycles** ($2(N-1) + K = 6 + 8$).
+   - 4 × 4 matrix multiplication in **10 clock cycles** ($2(N-1) + K = 6 + 4$).
+   - 4 × 8 by 8 × 4 matrix multiplication in **14 clock cycles** ($2(N-1) + K = 6 + 8$).
 3. **Part C — CNN Training & Systolic Inference on MNIST:**
    - **Part C (i):** Trained the specified CNN on the MNIST dataset (60,000 train, 10,000 test) achieving **96.08% train** and **98.47% test accuracy** (exceeding the 80% threshold).
-   - **Part C (ii):** Formulated 2D grayscale convolutions as matrix multiplications using the **`im2col`** algorithm, quantized all weights and activations to signed 8-bit integers (`[-128, 127]`), and executed end-to-end inference on the systolic array with $4 \times 4$ block tiling, achieving **99.00% accuracy** on 100 balanced test samples (10 samples per digit class 0–9).
+   - **Part C (ii):** Formulated 2D grayscale convolutions as matrix multiplications using the **`im2col`** algorithm, quantized all weights and activations to signed 8-bit integers (`[-128, 127]`), and executed end-to-end inference on the systolic array with 4 × 4 block tiling, achieving **99.00% accuracy** on 100 balanced test samples (10 samples per digit class 0–9).
 
 ---
 
@@ -77,10 +77,10 @@ Execute the automated test script in PowerShell:
 .\run_all_simulations.ps1
 ```
 This compiles and verifies all four hardware modules with Icarus Verilog:
-- `[1/4] Part A (PE):` Verifies $a_{out}$, $b_{out}$, and $c_{out}$ accumulation $\rightarrow$ **PASS**
-- `[2/4] Part B(i) (4x4 Matmul):` Multiplies two $4 \times 4$ matrices in 10 cycles $\rightarrow$ **PASS**
-- `[3/4] Part B(ii) (4x8 x 8x4):` Multiplies $4 \times 8$ and $8 \times 4$ matrices in 14 cycles $\rightarrow$ **PASS**
-- `[4/4] Part C(ii) (CNN Inference):` Computes Conv1 patch dot-products with 0 mismatches $\rightarrow$ **PASS**
+- `[1/4] Part A (PE):` Verifies `a_out`, `b_out`, and `c_out` accumulation → **PASS**
+- `[2/4] Part B(i) (4x4 Matmul):` Multiplies two 4 × 4 matrices in 10 cycles → **PASS**
+- `[3/4] Part B(ii) (4x8 x 8x4):` Multiplies 4 × 8 and 8 × 4 matrices in 14 cycles → **PASS**
+- `[4/4] Part C(ii) (CNN Inference):` Computes Conv1 patch dot-products with 0 mismatches → **PASS**
 
 ### 2. Google Colab Notebook
 Upload `google_colab_cnn_notebook.ipynb` (from `EE224_Project_Submission_Package.zip`) to [Google Colab](https://colab.research.google.com/):
@@ -96,7 +96,7 @@ Upload `google_colab_cnn_notebook.ipynb` (from `EE224_Project_Submission_Package
 ```powershell
 python python/systolic_cnn_simulation.py
 ```
-Performs end-to-end inference across 100 balanced test samples (10 per digit) using $4 \times 4$ systolic tiling. Produces the confusion matrix and per-class breakdown.
+Performs end-to-end inference across 100 balanced test samples (10 per digit) using 4 × 4 systolic tiling. Produces the confusion matrix and per-class breakdown.
 
 ---
 
@@ -112,27 +112,31 @@ b_{\text{out}}(t) &= b_{\text{in}}(t - 1) \\
 c_{\text{out}}(t) &= c_{\text{out}}(t - 1) + a_{\text{in}}(t - 1) \cdot b_{\text{in}}(t - 1)
 \end{aligned}$$
 
-- **Word Lengths:** Parameterized with $W = 16$ bits (signed operands $a_{in}, b_{in}$) and accumulator $A = 32$ bits (signed $c_{out}$ with guard bits against overflow).
-- **Reset:** Synchronous active-high reset clears $c_{out}$, $a_{out}$, and $b_{out}$ to zero.
+- **Word Lengths:** Parameterized with $W = 16$ bits (signed operands `a_in`, `b_in`) and accumulator $A = 32$ bits (signed `c_out` with guard bits against overflow).
+- **Reset:** Synchronous active-high reset clears `c_out`, `a_out`, and `b_out` to zero.
 
 ---
 
 ### Part B: 4x4 Systolic Array (10 Marks)
 
-Sixteen PEs are connected in a 2D mesh where horizontal wires propagate data rows ($a$) and vertical wires propagate weight columns ($b$).
+Sixteen PEs are connected in a 2D mesh where horizontal wires propagate data rows (`a`) and vertical wires propagate weight columns (`b`).
 
-#### (i) Minimum Clock Cycles for $4 \times 4$ Matrix Multiplication
+#### (i) Minimum Clock Cycles for 4 × 4 Matrix Multiplication
 For matrices $A_{4 \times 4} \times B_{4 \times 4} = C_{4 \times 4}$:
+
 $$\text{Latency} = 2(N - 1) + K = 2(4 - 1) + 4 = 6 + 4 = \mathbf{10 \text{ clock cycles}}$$
+
 - **Propagation Skew:** Row $r$ is delayed by $r$ cycles; column $c$ is delayed by $c$ cycles. The final PE $(3, 3)$ begins computation at cycle $3 + 3 = 6$.
 - **Accumulation:** $K = 4$ multiplications accumulate from cycle 6 through cycle 9.
-- **Valid Result:** $c_{\text{out\_33}}$ is completely valid at **Cycle 10**.
+- **Valid Result:** `c_out_33` reaches its final settled value at **Cycle 10**.
 
-#### (ii) Minimum Clock Cycles for $4 \times 8$ by $8 \times 4$ Matrix Multiplication
+#### (ii) Minimum Clock Cycles for 4 × 8 by 8 × 4 Matrix Multiplication
 For matrices $A_{4 \times 8} \times B_{8 \times 4} = C_{4 \times 4}$:
+
 $$\text{Latency} = 2(N - 1) + K = 2(4 - 1) + 8 = 6 + 8 = \mathbf{14 \text{ clock cycles}}$$
-- Accumulation depth $K = 8$. The inner dimension streams for 8 consecutive cycles.
-- Final output matrix is completely valid at **Cycle 14**.
+
+- **Accumulation:** $K = 8$ terms are accumulated directly inside the 16 PEs.
+- **Valid Result:** `c_out_33` reaches its final settled value at **Cycle 14**.
 
 ---
 
@@ -140,30 +144,30 @@ $$\text{Latency} = 2(N - 1) + K = 2(4 - 1) + 8 = 6 + 8 = \mathbf{14 \text{ clock
 
 #### (i) Network Architecture & Training (MNIST)
 The model follows the exact specification from the project brief:
-- **Input:** $28 \times 28 \times 1$ grayscale images.
-- **Conv1:** 5 filters of $3 \times 3$, stride 1, valid padding, ReLU $\rightarrow (26, 26, 5)$.
-- **Pool1:** $2 \times 2$ Max Pooling $\rightarrow (13, 13, 5)$.
-- **Conv2:** 10 filters of $3 \times 3$, stride 1, valid padding, ReLU $\rightarrow (11, 11, 10)$.
-- **Pool2:** $2 \times 2$ Max Pooling $\rightarrow (5, 5, 10)$.
+- **Input:** 28 × 28 × 1 grayscale images.
+- **Conv1:** 5 filters of 3 × 3, stride 1, valid padding, ReLU → (26, 26, 5).
+- **Pool1:** 2 × 2 Max Pooling → (13, 13, 5).
+- **Conv2:** 10 filters of 3 × 3, stride 1, valid padding, ReLU → (11, 11, 10).
+- **Pool2:** 2 × 2 Max Pooling → (5, 5, 10).
 - **Dense1:** 128 units, ReLU activation (with dropout 0.45).
 - **Dense2:** 10 units, Softmax classification.
 
 **Training Results:**
-- **Training Accuracy:** **96.08%** (Threshold: $\ge 80\%$) $\rightarrow$ **PASSED**
-- **Test Accuracy (10,000 samples):** **98.47%** (Threshold: $\ge 80\%$) $\rightarrow$ **PASSED**
+- **Training Accuracy:** **96.08%** (Threshold: $\ge 80\%$) → **PASSED**
+- **Test Accuracy (10,000 samples):** **98.47%** (Threshold: $\ge 80\%$) → **PASSED**
 
 #### (ii) Mapping CNN to Systolic Array (im2col + Tiling)
 Convolutions and dense layers are mapped to matrix multiplication:
 
-| Layer | Input Dimension | Kernel / Operation | Matrix $A$ (Activations) | Matrix $B$ (Weights) | Output Matrix $C = A \times B$ |
+| Layer | Input Dimension | Kernel / Operation | Matrix A (Activations) | Matrix B (Weights) | Output Matrix C = A × B |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Conv1** | $28 \times 28 \times 1$ | 5 filters of $3 \times 3$ | **$676 \times 9$** | **$9 \times 5$** | **$676 \times 5$** |
-| **Conv2** | $13 \times 13 \times 5$ | 10 filters of $3 \times 3 \times 5$ | **$121 \times 45$** | **$45 \times 10$** | **$121 \times 10$** |
-| **Dense1** | $1 \times 250$ | 128 hidden units | **$1 \times 250$** | **$250 \times 128$** | **$1 \times 128$** |
-| **Dense2** | $1 \times 128$ | 10 output classes | **$1 \times 128$** | **$128 \times 10$** | **$1 \times 10$** |
+| **Conv1** | 28 × 28 × 1 | 5 filters of 3 × 3 | **676 × 9** | **9 × 5** | **676 × 5** |
+| **Conv2** | 13 × 13 × 5 | 10 filters of 3 × 3 × 5 | **121 × 45** | **45 × 10** | **121 × 10** |
+| **Dense1** | 1 × 250 | 128 hidden units | **1 × 250** | **250 × 128** | **1 × 128** |
+| **Dense2** | 1 × 128 | 10 output classes | **1 × 128** | **128 × 10** | **1 × 10** |
 
 **Systolic Array Block Tiling:**
-Because the hardware array is $4 \times 4$, larger matrix multiplications $C_{M \times N} = A_{M \times K} \times B_{K \times N}$ are partitioned into $4 \times 4$ sub-blocks. For each block, 4 rows of $A$ and 4 columns of $B$ stream into the array, evaluating each tile in $2(4 - 1) + K = 6 + K$ cycles.
+Because the hardware array is 4 × 4, larger matrix multiplications $C_{M \times N} = A_{M \times K} \times B_{K \times N}$ are partitioned into 4 × 4 sub-blocks. For each block, 4 rows of $A$ and 4 columns of $B$ stream into the array, evaluating each tile in $2(4 - 1) + K = 6 + K$ cycles.
 
 **100-Sample Test Results on Hardware Model:**
 - **Overall Systolic Inference Accuracy:** **99.00%** (99 out of 100 correct).
@@ -176,10 +180,10 @@ Because the hardware array is $4 \times 4$, larger matrix multiplications $C_{M 
 ## 🛠️ Intel Quartus Prime Synthesis & Simulation Guide
 
 1. **Launch Quartus Prime:** Open `verilog/verilog.qpf`.
-2. **Set Top-Level Entity:** Ensure `systolic_array_4x4` is set as the Top-Level Entity (*Project $\rightarrow$ Set as Top-Level Entity*).
-3. **Run Analysis & Synthesis:** Press `Ctrl + K`. Inspect the RTL Viewer (*Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer*) to confirm the 2D mesh topology.
+2. **Set Top-Level Entity:** Ensure `systolic_array_4x4` is set as the Top-Level Entity (*Project → Set as Top-Level Entity*).
+3. **Run Analysis & Synthesis:** Press `Ctrl + K`. Inspect the RTL Viewer (*Tools → Netlist Viewers → RTL Viewer*) to confirm the 2D mesh topology.
 4. **NativeLink ModelSim Simulation:**
-   - Navigate to *Assignments $\rightarrow$ Settings $\rightarrow$ EDA Tool Settings $\rightarrow$ Simulation*.
-   - Under *NativeLink Settings*, select *Compile test bench* $\rightarrow$ Choose `tb_systolic_4x4` (or `tb_cnn_inference`).
-   - Run *Tools $\rightarrow$ Run Simulation Tool $\rightarrow$ RTL Simulation*.
+   - Navigate to *Assignments → Settings → EDA Tool Settings → Simulation*.
+   - Under *NativeLink Settings*, select *Compile test bench* → Choose `tb_systolic_4x4` (or `tb_cnn_inference`).
+   - Run *Tools → Run Simulation Tool → RTL Simulation*.
 5. **Timing Constraints ($F_{max}$):** The design achieves $F_{max} > 150\text{ MHz}$ on Intel MAX 10 targets under the provided `systolic.sdc` constraints.
